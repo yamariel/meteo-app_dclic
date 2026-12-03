@@ -17,16 +17,17 @@ dependencies:
   package_rename: ^1.10.1
   provider: ^6.1.5+1
 
-  material_ui: any
+  material_ui: ^1.12.0
 dev_dependencies:
   flutter_test:
     sdk: flutter
   flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.14.4
 
 flutter:
   uses-material-design: true
   assets:
-    - .env
+    - assets/config.env
     - assets/planete-terre.png
 package_rename_config:
   android:
@@ -51,3 +52,14 @@ flutter_native_splash:
   android_12:
     color: "#42a5f5"
     image: "assets/planete-terre.png"
+
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/planete-terre.png"
+
+  adaptive_icon_background: "#42A5F5"
+  adaptive_icon_foreground: "assets/planete-terre.png"
+
+  remove_alpha_ios: true
+  min_sdk_android: 21
