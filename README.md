@@ -61,7 +61,7 @@ cd meteo_app
 flutter pub get
 ```
 ### 4. Configurer les variables d'environnement
-Créez un fichier .env à la racine du projet et ajoutez vos identifiants OpenWeather :
+Créez le fichier `assets/config.env` et ajoutez vos identifiants OpenWeather :
 ```text
 apiKey=VOTRE_CLE_API_OPENWEATHER_ICI
 baseUrl=[https://api.openweathermap.org/data/2.5/weather](https://api.openweathermap.org/data/2.5/weather)
