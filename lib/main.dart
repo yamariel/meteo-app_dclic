@@ -1,10 +1,11 @@
+import 'package:intl/date_symbol_data_local.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_dotenv/flutter_dotenv.dart';
-import 'package:intl/date_symbol_data_local.dart';
-import 'package:meteo_app/controllers/weather_controller.dart';
-import 'package:meteo_app/views/weather_views.dart';
 import 'package:provider/provider.dart';
+
+import 'controllers/weather_controller.dart';
+import 'views/weather_views.dart';
 
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
